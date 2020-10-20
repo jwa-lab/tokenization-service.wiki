@@ -1,10 +1,10 @@
 1. [Token](#token)
-2. Tokenization Service(#tokenization-service)
-3. Tokenization Service Fast Storage(#tokenization-service-fast-storage)
-4. Tokenization Service Persistent Storage(#tokenization-service-persistent-storage)
-5. Custodian(#custodian)
-6. Tokenization Service User(#tokenization-service-user)
-7. Token User(#token-user)
+2. [Tokenization Service](#tokenization-service)
+3. [Tokenization Service Fast Storage](#tokenization-service-fast-storage)
+4. [Tokenization Service Persistent Storage](#tokenization-service-persistent-storage)
+5. [Custodian](#custodian)
+6. [Tokenization Service User](#tokenization-service-user)
+7. [Token User](#token-user)
 
 ### Token
 
